@@ -1,0 +1,29 @@
+# MyST configuration for comic docs
+version: 1
+project:
+  title: 量潮创始人漫画
+  description: 量潮创始人漫画制作
+  keywords:
+    - 量潮科技
+    - 漫画
+  authors:
+    - name: 量潮科技
+  github: https://github.com/quanttide/quanttide-founder
+  license: Proprietary
+  exclude:
+    - CHANGELOG.md
+    - ROADMAP.md
+    - .quanttide/**
+  exports:
+    - id: comic-pdf
+      format: pdf
+      template: plain_latex_book
+      output: ./_build/exports/comic.pdf
+      latex:
+        engine: xelatex
+  toc:
+    - file: README.md
+site:
+  template: book-theme
+  options:
+    folders: false
